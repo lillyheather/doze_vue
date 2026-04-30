@@ -1,0 +1,86 @@
+@import './base.css';
+
+body {
+  display: flex;
+  place-items: center;
+  min-height: 100vh;
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto 10px auto;
+  place-items: center;
+  font-weight: normal;
+  display: flex;
+  padding: 0 2rem;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  width: 150px;
+  height: 50px;
+  font-size: 1.2rem;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #1e1a4d;
+  color: #add8e6;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-family: 'Georgia', serif;
+  font-weight: 500;
+}
+
+button:hover {
+  background-color: #3b2d68;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: #add8e6;
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (min-width: 1024px) {
+  #app {
+  max-width: 1280px;
+  margin: 10px auto 10px auto;
+  place-items: center;
+  font-weight: normal;
+  padding: 0 2rem;
+  text-align: center;
+  }
+}
+
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.page-enter-from {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.page-leave-to {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+@media (max-width: 800px) {
+  .activities {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 900px) {
+  .entry-form {
+    max-width: 700px;
+
+  }
+}
